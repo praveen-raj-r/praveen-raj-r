@@ -1,6 +1,6 @@
 # Hi 👋, I'm Praveen Raj
 
-![Frontend engineer working with React and Next.js](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&vCenter=true&width=700&lines=Frontend+Engineer+%7C+React+%2B+Next.js;Tables%2C+Kanban+boards%2C+real-time+feeds;Root+causes%2C+not+workarounds)
+**Frontend engineer building data-heavy, real-time SaaS UIs with React and Next.js**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://praveen-raj.vercel.app)
 [![Writing](https://img.shields.io/badge/Writing-7C3AED?style=for-the-badge&logo=readme&logoColor=white)](https://praveen-raj.vercel.app/blog)
