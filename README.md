@@ -1,72 +1,23 @@
-<h1 align="center">Hi 👋, I'm Praveen Raj</h1>
-<h3 align="center">
-Frontend Engineer • React & Next.js • Building Clean, Scalable Web Experiences
-</h3>
+# Hi 👋, I'm Praveen Raj
 
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&center=true&vCenter=true&width=900&lines=Frontend+Engineer+who+loves+clean+UI+and+clear+logic;React+%7C+Next.js+%7C+TypeScript+%7C+Tailwind;Build.+Refactor.+Optimize.+Repeat." 
-    alt="Typing SVG" 
-  />
+**Frontend engineer building data-heavy, real-time SaaS UIs with React and Next.js**
+
+I work on the parts of a product people use all day: tables, Kanban boards, real-time feeds and form flows. I like tracking down the root cause of stale caches, layout shifts and re-render problems. 2+ years building production web apps.
+
+[Portfolio](https://praveen-raj.vercel.app) · [Writing](https://praveen-raj.vercel.app/blog) · [Resume](https://praveen-raj.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/praveenraj-sde/) · [Email](mailto:praveen1220raj@gmail.com)
+
+## Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Hostr](https://github.com/praveen-raj-r/hostr) · [live](https://hostr-ai.vercel.app/) | AI-assisted event management with QR check-in | Next.js, Convex, Clerk |
+| [Live Board](https://github.com/praveen-raj-r/live-board) · [live](https://live-kanban-board.vercel.app/) | Real-time collaborative Kanban, no account needed | React, TypeScript, Supabase |
+| [Inkbot](https://github.com/praveen-raj-r/inkbot) · [live](https://inkbotai.vercel.app/) | Creator CMS with AI-assisted writing | Next.js, Convex, Clerk, Gemini |
+| [Weatherly](https://github.com/praveen-raj-r/weatherly) | Weather app with hourly trends and a 5-day forecast | React, TypeScript, TanStack Query |
+| [VitalScope](https://github.com/praveen-raj-r/vitalscope) | Core Web Vitals monitoring: SDK and dashboard | TypeScript |
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,vite,supabase,prisma,git,figma,vercel" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Redux, Vite, Supabase, Prisma, Git, Figma, Vercel" />
 </p>
-
----
-
-## 🧠 About Me
-
-- 👨‍💻 **Frontend Engineer** with **2+ years** of experience building production-ready web apps  
-- ⚛️ Specialized in **React & Next.js** with a strong focus on **UX, performance, and maintainability**
-- 🎯 I enjoy turning **complex requirements into simple, intuitive interfaces**
-- 🧩 Comfortable working with **design systems, reusable components, and state management**
-- 🚀 Currently improving skills in **testing, backend fundamentals, and system thinking**
-- 💡 Strong believer in **learning by building real projects**
-
----
-
-## 🛠 Tech Stack
-
-**Core**
-- React, Next.js, TypeScript, JavaScript  
-- Tailwind CSS, CSS3, HTML5  
-
-**State & Data**
-- Redux Toolkit, Context API  
-- Firebase, REST APIs  
-
-**Tooling**
-- Vite, Git & GitHub  
-- Component-driven development  
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,vite,styledcomponents,jquery,bootstrap,electron,materialui" />
-</p>
-
-## 🛠 IDE and Tools I Use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma,aws,stackoverflow,supabase,vercel,netlify,npm,prisma,discord" />
-</p>
-  
----
-
-## 🌍 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/praveenraj-sde/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Praveen%20Raj-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://instagram.com/nameispraveenraj" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@nameispraveenraj-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:praveen1220raj@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-praveen1220raj@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>“Write code like someone else will maintain it — because they will.”</i>
-</p>
-
-<!-- Crafted with ❤️ by Praveen Raj -->
