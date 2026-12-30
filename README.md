@@ -12,11 +12,7 @@
 
 ## 🧠 About me
 
-I'm a frontend engineer with **2+ years** of experience building production web apps. I work on the interactive, data-heavy parts of SaaS, the UI people use all day.
-
-- 🧩 **What I build:** tables, Kanban boards, real-time feeds and form flows
-- 🔍 **How I work:** I trace stale caches, layout shifts and re-render problems to their root cause
-- 🎯 **Looking for:** a team that ships real product and cares about the details
+I'm a frontend engineer with **3.5+ years** of experience building production web apps. I work on the UI people use all day: tables, Kanban boards, real-time feeds and form flows.
 
 ## 🚀 Featured projects
 
